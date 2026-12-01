@@ -48,14 +48,14 @@ const activities: Activity[] = [
 ];
 
 const moments = [
-	{ src: "/sobre-nos-turma.jpg", alt: "Crianças e educadores em uma atividade de aprendizagem" },
-	{ src: "/hero-educacao.jpg", alt: "Crianças participando de uma atividade educativa" },
-	{ src: "/mural-arte.jpg", alt: "Jovens desenvolvendo uma atividade artística" },
-	{ src: "/sobre-nos-atividades.jpg", alt: "Grupo reunido durante uma atividade da Associação" },
-	{ src: "/hero-educacao.jpg", alt: "Crianças aprendendo e brincando juntas" },
-	{ src: "/sobre-nos-turma.jpg", alt: "Turma reunida para uma experiência de convivência" },
-	{ src: "/mural-arte.jpg", alt: "Participantes criando uma produção artística" },
-	{ src: "/sobre-nos-atividades.jpg", alt: "Crianças e adolescentes em uma oficina" },
+	{ src: "/momento-aula-flauta.jpg", alt: "Professor e alunos tocando flauta doce durante aula de música" },
+	{ src: "/momento-roda-danca.jpg", alt: "Educadora e crianças de mãos dadas em roda durante atividade em sala" },
+	{ src: "/momento-pular-corda.jpg", alt: "Crianças e educadores brincando de pular corda no pátio da Associação" },
+	{ src: "/momento-violao.jpg", alt: "Educador e aluna sorrindo com um violão em sala de aula" },
+	{ src: "/momento-gramado.jpg", alt: "Crianças com uniforme do Espaço Voar sentadas na grama durante atividade ao ar livre" },
+	{ src: "/momento-brincadeira-agua.jpg", alt: "Crianças se divertindo no escorregador com água e espuma no pátio" },
+	{ src: "/momento-mesa-posta.jpg", alt: "Educadora e crianças reunidas ao redor de uma mesa posta na sala de leitura" },
+	{ src: "/momento-golfe-parque.jpg", alt: "Turma reunida sob as árvores ao ar livre durante atividade com tacos de golfe" },
 ];
 
 function ActivityIcon({ icon: Icon }: Pick<Activity, "icon">) {
