@@ -123,7 +123,7 @@ export default function Home() {
               Quero ajudar
             </a>
           </div>
-          <div className="order-1 overflow-hidden rounded-[0.875rem] lg:order-2">
+          <div className="order-1 overflow-hidden rounded-[0.875rem] sm:mx-auto sm:w-[80%] md:w-[65%] lg:order-2 lg:mx-0 lg:w-full">
             <HeroGallery />
           </div>
         </div>
@@ -131,7 +131,7 @@ export default function Home() {
 
       <section id="conheca-associacao" className="bg-white">
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12 lg:px-6 lg:py-16">
-          <ParallaxImage className="overflow-hidden rounded-xl">
+          <ParallaxImage className="overflow-hidden rounded-xl md:mx-auto md:w-[80%]">
             <Image
               src="/inicio-32-anos.jpg"
               alt="Crianças e educadoras comemorando os 32 anos da Associação"

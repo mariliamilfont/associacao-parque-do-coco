@@ -139,6 +139,7 @@ const supportItems: { icon: IconName; title: string; description: string }[] = [
 const milestones = [
 	{
 		title: "1993",
+		columnClass: "md:col-start-1",
 		icon: Sprout,
 		label: "Fundação",
 		description:
@@ -147,6 +148,7 @@ const milestones = [
 	},
 	{
 		title: "Início",
+		columnClass: "md:col-start-2",
 		icon: Trees,
 		label: "Parque do Cocó",
 		description:
@@ -155,6 +157,7 @@ const milestones = [
 	},
 	{
 		title: "Sede própria",
+		columnClass: "md:col-start-3",
 		icon: House,
 		label: "Crescimento",
 		description:
@@ -163,6 +166,7 @@ const milestones = [
 	},
 	{
 		title: "Ampliação",
+		columnClass: "md:col-start-4",
 		icon: BookOpen,
 		label: "Atividades",
 		description:
@@ -171,6 +175,7 @@ const milestones = [
 	},
 	{
 		title: "Hoje",
+		columnClass: "md:col-start-5",
 		icon: Heart,
 		label: "Atuação",
 		description:
@@ -224,12 +229,17 @@ export default function AboutUs() {
 					<h2 id="history-heading" className="max-w-4xl text-2xl font-extrabold leading-tight text-[#286d8b] sm:text-3xl">
 						Desde 1993, a Associação Beneficente Parque do Cocó desenvolve um trabalho social e educativo voltado para crianças e adolescentes de comunidades
 					</h2>
-					<TimelineReveal className="relative mt-8 grid gap-7 after:absolute after:left-[5%] after:right-[5%] after:top-1/2 after:hidden after:border-t-2 after:border-[#dce9ec] after:content-[''] md:grid-cols-5 md:gap-3 md:after:block">
+					<TimelineReveal className="relative mt-8 grid gap-7 after:hidden after:content-[''] md:grid-cols-5 md:grid-rows-[auto_4rem_auto] md:gap-x-3 md:gap-y-0 md:after:col-span-full md:after:row-start-2 md:after:mx-[5%] md:after:block md:after:self-center md:after:border-t-2 md:after:border-[#dce9ec]">
 						{milestones.map((milestone) => (
-							<li key={milestone.title} className="relative md:min-h-[33rem]">
+							<li
+								key={milestone.title}
+								className={`relative ${milestone.columnClass} ${milestone.position === "top" ? "md:row-start-1" : "md:row-start-3"}`}
+							>
 								<span
 									aria-hidden="true"
-									className={`absolute -left-4 top-1 z-10 h-3 w-3 rounded-full border-2 border-white bg-[#65ad70] md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 ${efeitos.iconesTimeline ? "md:h-7 md:w-7" : "md:h-5 md:w-5"}`}
+									className={`absolute -left-4 top-1 z-10 h-3 w-3 rounded-full border-2 border-white bg-[#65ad70] md:left-1/2 md:-translate-x-1/2 md:-translate-y-1/2 ${
+										milestone.position === "top" ? "md:top-full md:mt-8" : "md:top-0 md:-mt-8"
+									} ${efeitos.iconesTimeline ? "md:h-7 md:w-7" : "md:h-5 md:w-5"}`}
 								>
 									{efeitos.iconesTimeline ? (
 										<milestone.icon aria-hidden="true" className="hidden h-full w-full p-1.5 text-white md:block" strokeWidth={2.2} />
@@ -239,13 +249,7 @@ export default function AboutUs() {
 										</svg>
 									)}
 								</span>
-								<div
-									className={`flex h-full flex-col text-left sm:text-center ${
-										milestone.position === "top"
-											? "md:justify-start md:pb-[17.5rem]"
-											: "md:justify-end md:pt-[17.5rem]"
-									}`}
-								>
+								<div className="flex flex-col text-left sm:text-center">
 									<h3 className="text-lg font-bold text-[#286d8b]">{milestone.title}</h3>
 									<p className="mt-1 text-sm font-semibold text-[#65ad70]">{milestone.label}</p>
 									<p className="mx-auto mt-3 max-w-[14rem] text-sm leading-relaxed text-[#356c85]">
