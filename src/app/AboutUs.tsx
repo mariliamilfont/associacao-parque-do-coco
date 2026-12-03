@@ -222,7 +222,7 @@ export default function AboutUs() {
 				<section id="historia" aria-labelledby="history-heading" className="mt-16 scroll-mt-8 sm:mt-20">
 					<p className="mb-3 text-base font-semibold text-[#65ad70]">Nossa história</p>
 					<h2 id="history-heading" className="max-w-4xl text-2xl font-extrabold leading-tight text-[#286d8b] sm:text-3xl">
-						Desde 1993, a Associação Beneficente Parque do Cocó desenvolve um trabalho social e educativo voltado para crianças e adolescentes de comunidades.
+						Desde 1993, a Associação Beneficente Parque do Cocó desenvolve um trabalho social e educativo voltado para crianças e adolescentes de comunidades
 					</h2>
 					<TimelineReveal className="relative mt-8 grid gap-7 after:absolute after:left-[5%] after:right-[5%] after:top-1/2 after:hidden after:border-t-2 after:border-[#dce9ec] after:content-[''] md:grid-cols-5 md:gap-3 md:after:block">
 						{milestones.map((milestone) => (
@@ -260,7 +260,7 @@ export default function AboutUs() {
 				<section aria-labelledby="audience-heading" className="mt-14 sm:mt-16">
 					<p className="mb-3 text-base font-semibold text-[#65ad70]">Quem atendemos</p>
 					<h2 id="audience-heading" className="max-w-4xl text-2xl font-extrabold leading-tight text-[#286d8b] sm:text-3xl">
-						Nosso trabalho é voltado para crianças e adolescentes, contribuindo para sua educação, desenvolvimento e convivência.
+						Nosso trabalho é voltado para crianças e adolescentes, contribuindo para sua educação, desenvolvimento e convivência
 					</h2>
 					<p className="mt-3 text-base text-[#617b89]">
 						As atividades são realizadas principalmente no contraturno escolar.
@@ -292,7 +292,7 @@ export default function AboutUs() {
 				<section id="atuacao" aria-labelledby="activities-heading" className="mt-14 scroll-mt-8 sm:mt-16">
 					<p className="mb-3 text-base font-semibold text-[#65ad70]">Nossa atuação</p>
 					<h2 id="activities-heading" className="max-w-5xl text-2xl font-extrabold leading-tight text-[#286d8b] sm:text-3xl">
-						Nosso trabalho vai além do apoio escolar. Buscamos contribuir para a educação, a cultura, a convivência e o desenvolvimento social de crianças e adolescentes.
+						Nosso trabalho vai além do apoio escolar. Buscamos contribuir para a educação, a cultura, a convivência e o desenvolvimento social de crianças e adolescentes
 					</h2>
 					<div className="mt-6 grid gap-4 sm:grid-cols-2">
 						<InfoCard
@@ -337,7 +337,7 @@ export default function AboutUs() {
 				<section aria-labelledby="support-heading" className="mt-14 sm:mt-16">
 					<p className="mb-3 text-base font-semibold text-[#65ad70]">Como somos mantidos</p>
 					<h2 id="support-heading" className="max-w-5xl text-2xl font-extrabold leading-tight text-[#286d8b] sm:text-3xl">
-						Para manter suas atividades, a Associação conta com o apoio da igreja, de doações e do trabalho de voluntários.
+						Para manter suas atividades, a Associação conta com o apoio da igreja, de doações e do trabalho de voluntários
 					</h2>
 					{efeitos.carrosselMantidos ? (
 						<Carousel
@@ -367,7 +367,7 @@ export default function AboutUs() {
 					<div>
 						<p className="mb-3 text-base font-semibold text-[#65ad70]">Faça parte dessa história</p>
 						<h2 id="contribute-heading" className="text-3xl font-extrabold leading-tight text-[#286d8b] sm:text-4xl">
-							Existem diferentes formas de contribuir com o trabalho da Associação Beneficente Parque do Cocó.
+							Existem diferentes formas de contribuir com o trabalho da Associação Beneficente Parque do Cocó
 						</h2>
 						<p className="mt-4 text-base leading-relaxed text-[#617b89]">
 							Seja por meio de doações, trabalho voluntário ou apoio institucional, sua participação ajuda a fortalecer o atendimento às crianças e adolescentes.
