@@ -107,13 +107,13 @@ export default function Home() {
           <div className="order-2 lg:order-1">
             <span className={`eyebrow ${fx(efeitos.heroEntrada, "fx-rise")}`}>ASSOCIAÇÃO BENEFICENTE</span>
             <h1 className="mt-5 max-w-[31.25rem] text-4xl font-extrabold leading-[1.08] tracking-[-0.03em] text-[#246b8d] sm:text-[2.75rem]">
-              <Words text="Transformando oportunidades por meio da educação e da convivência" />
+              <Words text="Transformando vidas por meio da educação, do amor e da convivência" />
             </h1>
             <p
               className={`mt-5 max-w-[30rem] text-base leading-6 text-[#68757d] sm:text-[1.0625rem] ${fx(efeitos.heroEntrada, "fx-rise")}`}
               style={{ "--d": "1.1s" } as CSSProperties}
             >
-              Há mais de 30 anos, a Associação Beneficente Parque do Cocó desenvolve ações educativas e sociais para crianças e adolescentes em Fortaleza.
+             Há mais de 33 anos, a Associação Beneficente Parque do Cocó, uma ONG cristã e sem fins lucrativos, desenvolve ações educativas e sociais para crianças e adolescentes moradoras de Comunidades em Fortaleza.
             </p>
             <a
               href="/quero-ajudar"
