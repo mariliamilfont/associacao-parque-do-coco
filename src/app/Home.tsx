@@ -107,13 +107,13 @@ export default function Home() {
           <div className="order-2 lg:order-1">
             <span className={`eyebrow ${fx(efeitos.heroEntrada, "fx-rise")}`}>ASSOCIAÇÃO BENEFICENTE</span>
             <h1 className="mt-5 max-w-[31.25rem] text-4xl font-extrabold leading-[1.08] tracking-[-0.03em] text-[#246b8d] sm:text-[2.75rem]">
-              <Words text="Transformando oportunidades por meio da educação e da convivência" />
+              <Words text="Transformando vidas por meio da educação, do amor e da convivência" />
             </h1>
             <p
               className={`mt-5 max-w-[30rem] text-base leading-6 text-[#68757d] sm:text-[1.0625rem] ${fx(efeitos.heroEntrada, "fx-rise")}`}
               style={{ "--d": "1.1s" } as CSSProperties}
             >
-              Há mais de 30 anos, a Associação Beneficente Parque do Cocó desenvolve ações educativas e sociais para crianças e adolescentes em Fortaleza.
+             Há mais de 33 anos, a Associação Beneficente Parque do Cocó, uma ONG cristã e sem fins lucrativos, desenvolve ações educativas e sociais para crianças e adolescentes moradoras de Comunidades em Fortaleza.
             </p>
             <a
               href="/quero-ajudar"
@@ -123,7 +123,7 @@ export default function Home() {
               Quero ajudar
             </a>
           </div>
-          <div className="order-1 overflow-hidden rounded-[0.875rem] lg:order-2">
+          <div className="order-1 overflow-hidden rounded-[0.875rem] sm:mx-auto sm:w-[80%] md:w-[65%] lg:order-2 lg:mx-0 lg:w-full">
             <HeroGallery />
           </div>
         </div>
@@ -131,12 +131,12 @@ export default function Home() {
 
       <section id="conheca-associacao" className="bg-white">
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12 lg:px-6 lg:py-16">
-          <ParallaxImage className="overflow-hidden rounded-xl">
+          <ParallaxImage className="overflow-hidden rounded-xl md:mx-auto md:w-[80%]">
             <Image
-              src="/mural-arte.jpg"
-              alt="Jovens pintando um mural colorido"
-              width={1152}
-              height={768}
+              src="/inicio-32-anos.jpg"
+              alt="Crianças e educadoras comemorando os 32 anos da Associação"
+              width={1024}
+              height={683}
               className="aspect-[1.5] w-full object-cover"
             />
           </ParallaxImage>
