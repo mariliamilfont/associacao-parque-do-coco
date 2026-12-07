@@ -292,7 +292,7 @@ export default function AboutUs() {
 				<section id="atuacao" aria-labelledby="activities-heading" className="mt-14 scroll-mt-8 sm:mt-16">
 					<p className="mb-3 text-base font-semibold text-[#65ad70]">Nossa atuação</p>
 					<h2 id="activities-heading" className="max-w-5xl text-2xl font-extrabold leading-tight text-[#286d8b] sm:text-3xl">
-						Nosso trabalho vai além do apoio escolar. Buscamos contribuir para a educação, a cultura, a convivência e o desenvolvimento social de crianças e adolescentes.
+						Nosso trabalho vai além do apoio escolar. Buscamos contribuir para a educação, a cultura, a convivência, desenvolvimento social, emocional e espiritual de crianças e adolescentes.
 					</h2>
 					<div className="mt-6 grid gap-4 sm:grid-cols-2">
 						<InfoCard
